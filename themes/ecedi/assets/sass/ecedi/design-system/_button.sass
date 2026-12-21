@@ -1,0 +1,28 @@
+////
+/// Osuny ecedi theme
+/// @file index Design-system - Button
+////
+
+
+// todo adjust (code From ctr-academie)
+%button-default
+  @include button
+  @include button-transition-custom
+
+%button-accent
+  @include button-accent
+  @include button-transition-custom
+
+  --btn-border: #{$btn-border-width} solid var(--btn-color)
+  --btn-hover-background: #{$color-custom-secondary}
+
+%button-reversed
+  @include button-reversed
+  @include button-transition-custom
+
+  --btn-color: #{$color-text}
+  --btn-border: #{$btn-border-width} solid var(--btn-color)
+  --btn-hover-background: #{$color-custom-secondary}
+
+.button, .btn, [class='button-']
+  @include button-transition-custom

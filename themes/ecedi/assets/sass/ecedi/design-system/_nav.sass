@@ -1,0 +1,55 @@
+////
+/// Osuny ecedi theme
+/// @file Design-system - Nav.
+////
+
+.nav
+  &-level-1
+    .primary-menu &
+      @include media-breakpoint-up(desktop)
+        gap: pxToRem(10)
+    .upper-menu &
+      header#document-header &
+        @include media-breakpoint-down(desktop)
+          flex-direction: column
+          gap: 0
+          height: unset
+          margin-bottom: $spacing-3
+
+      a[target="_blank"]:not(.icon)
+        &::after
+          content: unset
+
+    > li
+      .primary-menu &
+        border-bottom: none !important
+      > span,
+      > a,
+      > button
+        header &
+          @include media-breakpoint-down(desktop)
+            padding-block: $spacing-2!important
+          @include media-breakpoint-up(desktop)
+            border-radius: pxToRem(12)
+            transition: color $color-duration, background-color $color-duration
+            padding: pxToRem(6) pxToRem(14) !important
+        .primary-menu &
+          font-size: var(--body-size)
+          font-family: $body-font-family
+
+        .upper-menu &
+          font-size: pxToRem(16)
+          @include media-breakpoint-up(desktop)
+            font-size: pxToRem(20)
+
+        &:hover,
+        &:focus-visible
+          header &
+            @include media-breakpoint-up(desktop)
+              color: $color-background !important
+          .primary-menu &
+            @include media-breakpoint-up(desktop)
+              background-color: $header-color
+          .upper-menu &
+            @include media-breakpoint-up(desktop)
+              background-color: $header-upper-menu-color

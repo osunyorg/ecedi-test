@@ -1,9 +1,0 @@
-{{ $fileCtrlA := "/assets/images/logo-ctrla.svg" }}
-{{ $fileCtrlADimensions := partial "commons/image/helpers/GetDimensions" (dict "context" . "file" $fileCtrlA "static" true) }}
-
-{{ partial "commons/logo.html" site.Params.logo.footer }}
-<p>
-    ecedi est une marque du groupe <a href="https://www.ctrla.fr/" target="_blank" rel="noopener noreferrer" title="{{ i18n "commons.link.blank_aria" (dict "Title" "Ctrl-A") }}">Ctrl-A</a>, pour des transformations justes et utiles
-</p>
-
-<img src="{{ $fileCtrlA }}" alt="Ctrl-a" height="{{ index $fileCtrlADimensions 1 }}" width="{{ index $fileCtrlADimensions 0 }}">

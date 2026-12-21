@@ -1,0 +1,66 @@
+////
+/// Osuny ecedi theme
+/// @file Design-system - Header.
+////
+
+header#document-header
+  --header-logo-size: calc(7.5 *  #{$header-logo-height})
+  @include media-breakpoint-up(desktop)
+    --header-logo-size: calc(7.5 *  #{$header-logo-height-desktop})
+    display: flex
+    flex-direction: column
+    align-items: flex-end
+    gap: pxToRem(8)
+    padding-block: $header-nav-padding-y-desktop
+    padding-left: calc(var(--header-logo-size) + #{pxToRem(30)})
+    padding-right: var(--grid-gutter)
+  @include media-breakpoint-up(xxxl)
+    flex-direction: row
+    justify-content: space-between
+    align-items: center
+
+  .upper-menu,
+  .primary-menu
+    .container
+      @include media-breakpoint-up(desktop)
+        @include reset-container
+
+  .upper-menu
+    font-family: $heading-font-family
+    @include media-breakpoint-down(desktop)
+      top: 100%
+    @include media-breakpoint-up(desktop)
+      order: 2
+
+    ul
+      gap: pxToRem(10)
+
+  .primary-menu
+    @include media-breakpoint-up(desktop)
+      padding-block: 0
+
+    > .container
+      @include media-breakpoint-down(desktop)
+        justify-content: end
+    .menu
+      @include media-breakpoint-down(desktop)
+        padding-top: 0
+  .logo
+    position: absolute
+    top: 0
+    left: 0
+    display: flex
+    align-items: center
+    padding-left: pxToRem(10)
+    background-color: $color-custom-primary
+    border-radius: var(--radius-a)
+    transition: height $default-duration
+    width: var(--header-logo-size)
+    height: var(--header-logo-size)
+
+    @include media-breakpoint-up(desktop)
+      padding-left: pxToRem(18)
+
+    .has-menu-sticky &,
+    .has-menu-opened &
+      height: var(--header-height)
