@@ -15,6 +15,38 @@ for = ["**/*.png", "**/*.jpg", "**/*.jpeg", "**/*.gif", "**/*.webp"]
 Cache-Control = "max-age=31536000, no-transform, public"
 
 [[redirects]]
+from = "/conseil-en-strategie-digitale/index.html"
+to = "/nos-expertises/conseil-en-strategie-digitale/"
+
+[[redirects]]
+from = "/maintenance/index.html"
+to = "/nos-expertises/maintenance/"
+
+[[redirects]]
+from = "/data-ia-et-automatisation/index.html"
+to = "/nos-expertises/data-ia-et-automatisation/"
+
+[[redirects]]
+from = "/hebergement/index.html"
+to = "/nos-expertises/hebergement/"
+
+[[redirects]]
+from = "/deploiement-de-services-numeriques/index.html"
+to = "/nos-expertises/deploiement-de-services-numeriques/"
+
+[[redirects]]
+from = "/reprise-et-migration-de-sites/index.html"
+to = "/nos-expertises/reprise-et-migration-de-sites/"
+
+[[redirects]]
 from = "/agenda/2024-04-27-test-evenement/index.html"
 to = "/agenda/2024/test-evenement/"
+
+[[redirects]]
+from = "/formation/index.html"
+to = "/nos-expertises/formation/"
+
+[[redirects]]
+from = "/accessibilite-numerique/index.html"
+to = "/nos-expertises/accessibilite-numerique/"
 
