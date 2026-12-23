@@ -2,3 +2,8 @@
 /// Osuny ecedi theme
 /// @file Design-system - Hero.
 ////
+
+.hero
+  .breadcrumb-nav
+   @include media-breakpoint-down(xxxl)
+      padding-left: calc(var(--header-logo-size) - var(--grid-gutter) + #{pxToRem(44)})
