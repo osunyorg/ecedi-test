@@ -1,0 +1,28 @@
+////
+/// Osuny ecedi theme
+/// @file Block - key-figures.
+////
+
+.block-key_figures
+  li
+    .key-figure-text
+      color: var(--color-custom-primary)
+      @include media-breakpoint-up(md)
+        text-align: center
+
+      > span
+        display: flex
+        align-items: last baseline
+        text-align: left
+        color: var(--color-accent)
+        @include media-breakpoint-up(md)
+          justify-content: center
+
+        strong
+          flex-shrink: 0
+          color: var(--color-custom-primary)
+          @include media-breakpoint-up(md)
+            text-align: right
+
+    img
+      margin-inline: auto

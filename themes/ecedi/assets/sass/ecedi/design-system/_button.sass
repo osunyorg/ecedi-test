@@ -1,0 +1,44 @@
+////
+/// Osuny ecedi theme
+/// @file index Design-system - Button
+////
+
+// Default buttons
+.button, .btn, [class='button-']
+  @include button-custom
+
+// Accent buttons
+%custom-button-accent
+  @include button-custom
+  --btn-hover-background: var(--color-custom-primary)
+
+.button--accent,
+.button-accent
+  @extend %custom-button-accent
+
+// Alt buttons
+%custom-button-alt
+  @include button-custom
+  --btn-color: var(--color-custom-primary)
+  --btn-background: var(--color-alt)
+  --btn-border: #{$btn-border-width} solid var(--btn-color)
+  --btn-hover-color: var(--color-background)
+  --btn-hover-background: var(--color-custom-primary)
+  --btn-hover-border: #{$btn-border-width} solid var(--btn-hover-background)
+
+.button--alt,
+.button-alt // Legacy
+  @extend %custom-button-alt
+
+// Reversed buttons
+%custom-button-reversed
+  @include button-custom
+  --btn-color: #{$btn-background}
+  --btn-background: transparent
+  --btn-border: #{$btn-border-width} solid var(--btn-color)
+  --btn-hover-color: #{$btn-hover-color}
+  --btn-hover-background: #{$btn-background}
+  --btn-hover-border: #{$btn-border-width} solid var(--btn-hover-color)
+
+.button--reversed
+  @extend %custom-button-reversed

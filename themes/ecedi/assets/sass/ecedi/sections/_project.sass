@@ -1,0 +1,30 @@
+////
+/// Osuny ecedi theme
+/// @file Section - Project.
+////
+
+.projects__section
+  --dropdown-background: var(--color-background)
+  background-color: var(--color-background-alt)
+
+.project
+  min-height: pxToRem(90)
+
+  .project-title
+    a
+      @include hover-translate-icon(after)
+      @include icon(arrow-right-line, after, true)
+      @include bottom-right-arrow
+
+  .project-content .project-title,
+  .project-meta time
+    font-size: var(--h2-size)
+    font-weight: 500
+    color: var(--color-custom-primary)
+
+  [class$="-categories"]
+    a
+      @extend .chip
+      text-decoration: none
+      &:hover
+        border-color: var(--color-accent)

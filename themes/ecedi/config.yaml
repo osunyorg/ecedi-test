@@ -1,0 +1,21 @@
+theme: osuny
+_merge: deep
+params:
+  summary:
+    position: hero
+  search:
+    active: false
+
+  # COMPONENTS
+  components:
+    lightbox:
+      disabled: true
+
+  # SECTIONS
+  projects:
+    index:
+      layout: grid
+      options:
+        subtitle: false
+        summary: false
+        year: true

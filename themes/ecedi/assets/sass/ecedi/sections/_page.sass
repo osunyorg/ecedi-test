@@ -1,0 +1,37 @@
+////
+/// Osuny ecedi theme
+/// @file Section - Page.
+////
+
+.page
+  .pages--grid &
+    --page-arrow-bg: inherit
+
+    height: 100%
+    color: var(--color-custom-primary)
+    background-color: var(--color-background)
+    padding: $spacing-3 $spacing-3 $spacing-5
+    border-radius: var(--radius-a)
+    @include media-breakpoint-up(desktop)
+      padding: pxToRem(32) pxToRem(40) pxToRem(92)
+
+    &:has(a:hover)
+      --page-arrow-bg: #{$color-custom-secondary}
+      background-color: var(--color-accent)
+      color: var(--color-background)
+
+    &-title
+      margin-bottom: $spacing-2
+
+    a
+      @include bottom-right-arrow(#{pxToRem(30)} #{pxToRem(24)})
+        color: var(--color-custom-primary)
+        padding: pxToRem(4) pxToRem(4) pxToRem(4) 0
+        @include media-breakpoint-up(desktop)
+          right: pxToRem(40)
+          bottom: pxToRem(32)
+
+    &-subtitle
+      @include body-text
+      color: inherit
+      font-weight: $body-weight
