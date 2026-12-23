@@ -1,0 +1,32 @@
+////
+/// Osuny ecedi theme
+/// @file index Utils - Button
+////
+
+@mixin button-custom-transition
+  transition: all $button-duration ease
+  &::after
+    transition: all $button-duration ease
+  &:hover
+    --btn-border-radius: 0
+    &::after
+      transform: translateX(#{pxToRem(5)})
+
+@mixin block-button-icon($icon)
+  a,
+  a[target='blank']
+    &:not(.icon)
+      @include button-icon($icon)
+
+/// Make all area clickable
+/// To exclude link(s) from clickable area, add "position: relative" to it
+%all-click
+  position: relative
+  a::before
+    content: ''
+    position: absolute
+    top: 0
+    left: 0
+    width: 100%
+    height: 100%
+    z-index: 1
