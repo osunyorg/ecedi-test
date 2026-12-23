@@ -8,21 +8,24 @@
 %button-default
   @include button
   @include button-transition-custom
+  @include button-icon('arrow-right-line')
 
-%button-accent
-  @include button-accent
-  @include button-transition-custom
-
-  --btn-border: #{$btn-border-width} solid var(--btn-color)
-  --btn-hover-background: #{$color-custom-secondary}
-
-%button-reversed
-  @include button-reversed
-  @include button-transition-custom
-
-  --btn-color: #{$color-text}
-  --btn-border: #{$btn-border-width} solid var(--btn-color)
-  --btn-hover-background: #{$color-custom-secondary}
+//%button-accent
+//  @include button-accent
+//  @include button-transition-custom
+//
+//  --btn-border: #{$btn-border-width} solid var(--btn-color)
+//  --btn-hover-background: #{$color-custom-secondary}
+//
+//%button-reversed
+//  @include button-reversed
+//  @include button-transition-custom
+//
+//  --btn-color: #{$color-text}
+//  --btn-border: #{$btn-border-width} solid var(--btn-color)
+//  --btn-hover-background: #{$color-custom-secondary}
 
 .button, .btn, [class='button-']
   @include button-transition-custom
+  @include button-icon('arrow-right-line')
+  min-width: unset

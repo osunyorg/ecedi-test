@@ -1,47 +1,34 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
+  <component name="AgentSessionsTreeProjectOrder">{}</component>
   <component name="AutoImportSettings">
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
     <list default="true" id="029ac534-c324-4236-9689-e6d2bc3e1f19" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/themes/ecedi/assets/sass/ecedi/blocks/_base.sass" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/themes/ecedi/assets/sass/ecedi/blocks/index.sass" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/themes/ecedi/assets/sass/ecedi/configuration/_blocks.sass" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/themes/ecedi/assets/sass/ecedi/configuration/_colors.sass" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/themes/ecedi/assets/sass/ecedi/configuration/_components.sass" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/themes/ecedi/assets/sass/ecedi/configuration/_spacings.sass" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/themes/ecedi/assets/sass/ecedi/configuration/_typography.sass" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/themes/ecedi/assets/sass/ecedi/configuration/index.sass" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/themes/ecedi/assets/sass/ecedi/design-system/_button.sass" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/themes/ecedi/assets/sass/ecedi/design-system/_footer.sass" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/themes/ecedi/assets/sass/ecedi/design-system/_header.sass" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/themes/ecedi/assets/sass/ecedi/design-system/_hero.sass" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/themes/ecedi/assets/sass/ecedi/design-system/_nav.sass" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/themes/ecedi/assets/sass/ecedi/design-system/index.sass" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/themes/ecedi/assets/sass/ecedi/sections/index.sass" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/themes/ecedi/assets/sass/ecedi/theme.sass" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/themes/ecedi/assets/sass/ecedi/utils/_css-variables.sass" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/themes/ecedi/assets/sass/ecedi/utils/_cta.sass" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/themes/ecedi/assets/sass/ecedi/utils/_fonts.sass" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/themes/ecedi/assets/sass/ecedi/utils/_structure.sass" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/themes/ecedi/assets/sass/ecedi/utils/index.sass" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/themes/ecedi/config.yaml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/themes/ecedi/layouts/_partials/footer/hooks/after-end.html" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/themes/ecedi/static/assets/fonts/DM-Serif-Text/dm-serif-text-v13-latin-regular.woff2" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/themes/ecedi/static/assets/fonts/Inter-Tight/inter-tight-600.woff2" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/themes/ecedi/static/assets/fonts/Inter-Tight/inter-tight-800.woff2" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/themes/ecedi/static/assets/fonts/Inter-Tight/inter-tight-regular.woff2" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/themes/ecedi/static/assets/images/logo-ctrla.svg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/themes/ecedi/static/assets/images/logo.svg" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/assets/sass/_configuration.sass" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/assets/sass/_fonts.sass" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/assets/sass/_style.sass" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/assets/sass/main.sass" beforeDir="false" afterPath="$PROJECT_DIR$/assets/sass/main.sass" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/config/_default/config.yaml" beforeDir="false" afterPath="$PROJECT_DIR$/config/_default/config.yaml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/layouts/_partials/footer/logo.html" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/static/assets/images/logo-ctrla.svg" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/static/assets/images/logo.svg" beforeDir="false" />
+      <change afterPath="$PROJECT_DIR$/themes/ecedi/assets/js/main.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/themes/ecedi/assets/js/parralax.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/themes/ecedi/assets/sass/ecedi/blocks/_call_to_action.sass" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/themes/ecedi/assets/sass/ecedi/blocks/_chapter.sass" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/themes/ecedi/assets/sass/ecedi/blocks/_definitions.sass" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/themes/ecedi/assets/sass/ecedi/blocks/_key_figures.sass" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/themes/ecedi/assets/sass/ecedi/blocks/_pages.sass" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/themes/ecedi/assets/sass/ecedi/sections/_page.sass" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/themes/ecedi/assets/sass/ecedi/utils/_parralax.sass" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.gitignore" beforeDir="false" afterPath="$PROJECT_DIR$/.gitignore" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/themes/ecedi/assets/sass/ecedi/blocks/_base.sass" beforeDir="false" afterPath="$PROJECT_DIR$/themes/ecedi/assets/sass/ecedi/blocks/_base.sass" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/themes/ecedi/assets/sass/ecedi/blocks/index.sass" beforeDir="false" afterPath="$PROJECT_DIR$/themes/ecedi/assets/sass/ecedi/blocks/index.sass" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/themes/ecedi/assets/sass/ecedi/configuration/_blocks.sass" beforeDir="false" afterPath="$PROJECT_DIR$/themes/ecedi/assets/sass/ecedi/configuration/_blocks.sass" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/themes/ecedi/assets/sass/ecedi/configuration/_spacings.sass" beforeDir="false" afterPath="$PROJECT_DIR$/themes/ecedi/assets/sass/ecedi/configuration/_spacings.sass" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/themes/ecedi/assets/sass/ecedi/configuration/_typography.sass" beforeDir="false" afterPath="$PROJECT_DIR$/themes/ecedi/assets/sass/ecedi/configuration/_typography.sass" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/themes/ecedi/assets/sass/ecedi/design-system/_button.sass" beforeDir="false" afterPath="$PROJECT_DIR$/themes/ecedi/assets/sass/ecedi/design-system/_button.sass" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/themes/ecedi/assets/sass/ecedi/design-system/_footer.sass" beforeDir="false" afterPath="$PROJECT_DIR$/themes/ecedi/assets/sass/ecedi/design-system/_footer.sass" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/themes/ecedi/assets/sass/ecedi/design-system/_header.sass" beforeDir="false" afterPath="$PROJECT_DIR$/themes/ecedi/assets/sass/ecedi/design-system/_header.sass" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/themes/ecedi/assets/sass/ecedi/design-system/_hero.sass" beforeDir="false" afterPath="$PROJECT_DIR$/themes/ecedi/assets/sass/ecedi/design-system/_hero.sass" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/themes/ecedi/assets/sass/ecedi/sections/index.sass" beforeDir="false" afterPath="$PROJECT_DIR$/themes/ecedi/assets/sass/ecedi/sections/index.sass" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/themes/ecedi/assets/sass/ecedi/utils/_css-variables.sass" beforeDir="false" afterPath="$PROJECT_DIR$/themes/ecedi/assets/sass/ecedi/utils/_css-variables.sass" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/themes/ecedi/assets/sass/ecedi/utils/index.sass" beforeDir="false" afterPath="$PROJECT_DIR$/themes/ecedi/assets/sass/ecedi/utils/index.sass" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/themes/osuny" beforeDir="false" afterPath="$PROJECT_DIR$/themes/osuny" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
@@ -50,19 +37,7 @@
     <option name="LAST_RESOLUTION" value="IGNORE" />
   </component>
   <component name="ComposerSettings">
-    <execution>
-      <execution>
-        <execution>
-          <execution>
-            <execution>
-              <execution>
-                <execution />
-              </execution>
-            </execution>
-          </execution>
-        </execution>
-      </execution>
-    </execution>
+    <execution />
   </component>
   <component name="EmbeddingIndexingInfo">
     <option name="cachedIndexableFilesCount" value="1272" />
@@ -77,61 +52,61 @@
   </component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.0000000000582077" />
-      <entry key="MS500" value="1.0089742058984144" />
-      <entry key="S2" value="1.3077861033639064" />
-      <entry key="S5" value="1.6242250950833022" />
-      <entry key="S10" value="1.7977952011635923" />
-      <entry key="S30" value="2.2090142940574666" />
-      <entry key="S60" value="3.357905313769622" />
-      <entry key="M2" value="6.51804296467285" />
-      <entry key="M5" value="14.310383358742397" />
-      <entry key="M10" value="24.167657323824194" />
-      <entry key="M15" value="32.61858543885612" />
-      <entry key="M30" value="54.42132282993124" />
-      <entry key="H1" value="90.29746365014975" />
-      <entry key="H2" value="137.91994238131122" />
-      <entry key="H4" value="189.81808471610472" />
-      <entry key="D1" value="287.8440855257889" />
-      <entry key="W1" value="316.6466124818009" />
+      <entry key="MS100" value="3.6471366871847625E-45" />
+      <entry key="MS500" value="1.2953597788791972E-9" />
+      <entry key="S2" value="0.005999260637992572" />
+      <entry key="S5" value="0.12950985848511065" />
+      <entry key="S10" value="0.3790377055447745" />
+      <entry key="S30" value="1.2855799771663943" />
+      <entry key="S60" value="2.7299789538149817" />
+      <entry key="M2" value="5.269692872929544" />
+      <entry key="M5" value="11.05435498656677" />
+      <entry key="M10" value="19.92471251304193" />
+      <entry key="M15" value="28.341526762226135" />
+      <entry key="M30" value="47.247036786114634" />
+      <entry key="H1" value="67.06805760103863" />
+      <entry key="H2" value="83.16908412591711" />
+      <entry key="H4" value="107.26948673510067" />
+      <entry key="D1" value="406.2793826794748" />
+      <entry key="W1" value="629.0849203517716" />
     </decayedCancelled>
     <decayedSelected>
-      <entry key="MS100" value="7.640288581119719E-33" />
-      <entry key="MS500" value="3.7724366244575925E-7" />
-      <entry key="S2" value="0.024783091946008372" />
-      <entry key="S5" value="0.22785690569309186" />
-      <entry key="S10" value="0.4773516548122281" />
-      <entry key="S30" value="0.8208054082523568" />
-      <entry key="S60" value="1.2945381571614956" />
-      <entry key="M2" value="2.535550582819318" />
-      <entry key="M5" value="5.780182297662669" />
-      <entry key="M10" value="9.943697903486562" />
-      <entry key="M15" value="13.537985353696573" />
-      <entry key="M30" value="22.43719381947298" />
-      <entry key="H1" value="35.81271820175256" />
-      <entry key="H2" value="52.11784144976402" />
-      <entry key="H4" value="67.33031571364042" />
-      <entry key="D1" value="90.08548651821879" />
-      <entry key="W1" value="95.93811158528504" />
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="8.749389517672378E-67" />
+      <entry key="S2" value="3.058401076496155E-17" />
+      <entry key="S5" value="2.478550519121395E-7" />
+      <entry key="S10" value="4.978611290302233E-4" />
+      <entry key="S30" value="0.08145957820805722" />
+      <entry key="S60" value="0.32848249338256347" />
+      <entry key="M2" value="0.7544436824331705" />
+      <entry key="M5" value="1.6145455353870168" />
+      <entry key="M10" value="2.9927191351426883" />
+      <entry key="M15" value="4.491194918145076" />
+      <entry key="M30" value="8.401622899964526" />
+      <entry key="H1" value="12.7838131080998" />
+      <entry key="H2" value="16.41344716235783" />
+      <entry key="H4" value="24.04044401913734" />
+      <entry key="D1" value="128.28158328504884" />
+      <entry key="W1" value="202.36134638347426" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="0.49311635224667977" />
-      <entry key="MS500" value="0.868865100045423" />
-      <entry key="S2" value="1.1386313146717202" />
-      <entry key="S5" value="1.6251468096156267" />
-      <entry key="S10" value="2.0882571156754115" />
-      <entry key="S30" value="2.923979640823746" />
-      <entry key="S60" value="4.567018260428931" />
-      <entry key="M2" value="8.971838957049284" />
-      <entry key="M5" value="20.02292464699837" />
-      <entry key="M10" value="34.05955183029407" />
-      <entry key="M15" value="46.112265438705236" />
-      <entry key="M30" value="76.823420266216" />
-      <entry key="H1" value="126.08216012561121" />
-      <entry key="H2" value="190.01723951820566" />
-      <entry key="H4" value="257.1348618635057" />
-      <entry key="D1" value="377.9263507894151" />
-      <entry key="W1" value="412.58422382972816" />
+      <entry key="MS100" value="1.0" />
+      <entry key="MS500" value="1.000000001060947" />
+      <entry key="S2" value="1.0057072063064283" />
+      <entry key="S5" value="1.12695160873202" />
+      <entry key="S10" value="1.3757738886825668" />
+      <entry key="S30" value="2.3603939045146776" />
+      <entry key="S60" value="4.047351739010978" />
+      <entry key="M2" value="7.009359127518747" />
+      <entry key="M5" value="13.65033803733722" />
+      <entry key="M10" value="23.897085895275463" />
+      <entry key="M15" value="33.81237438667018" />
+      <entry key="M30" value="56.63088832705027" />
+      <entry key="H1" value="80.83907659986662" />
+      <entry key="H2" value="100.57456196763307" />
+      <entry key="H4" value="132.30435357830905" />
+      <entry key="D1" value="535.556363078842" />
+      <entry key="W1" value="832.4452269970419" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
@@ -143,35 +118,38 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent"><![CDATA[{
-  "keyToString": {
-    "ModuleVcsDetector.initialDetectionPerformed": "true",
-    "RunOnceActivity.MCP Project settings loaded": "true",
-    "RunOnceActivity.ShowReadmeOnStart": "true",
-    "RunOnceActivity.git.unshallow": "true",
-    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
-    "codeWithMe.voiceChat.enabledByDefault": "false",
-    "com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1": "true",
-    "git-widget-placeholder": "main",
-    "junie.onboarding.icon.badge.shown": "true",
-    "last_opened_file_path": "/home/malika-hannotte/Projets/ecedi-osuny/themes/ecedi/static/assets/fonts/DM-Serif-Text",
-    "node.js.detected.package.eslint": "true",
-    "node.js.detected.package.jshint": "true",
-    "node.js.detected.package.tslint": "true",
-    "node.js.selected.package.eslint": "(autodetect)",
-    "node.js.selected.package.jshint": "",
-    "node.js.selected.package.tslint": "(autodetect)",
-    "nodejs_package_manager_path": "yarn",
-    "to.speed.mode.migration.done": "true"
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.MCP Project settings loaded&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
+    &quot;codeWithMe.voiceChat.enabledByDefault&quot;: &quot;false&quot;,
+    &quot;com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;feature-000000-init__ecedi__osuny__theme&quot;,
+    &quot;junie.onboarding.icon.badge.shown&quot;: &quot;true&quot;,
+    &quot;last_opened_file_path&quot;: &quot;/home/malika-hannotte/Projets/ecedi-osuny/themes/ecedi/assets/sass/ecedi/blocks&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.jshint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.jshint&quot;: &quot;&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;yarn&quot;,
+    &quot;to.speed.mode.migration.done&quot;: &quot;true&quot;
   }
-}]]></component>
+}</component>
   <component name="RecentsManager">
     <key name="CopyFile.RECENT_KEYS">
+      <recent name="$PROJECT_DIR$/themes/ecedi/assets/sass/ecedi/blocks" />
+      <recent name="$PROJECT_DIR$/themes/ecedi/assets/sass/ecedi/sections" />
+      <recent name="$PROJECT_DIR$/themes/ecedi/assets" />
       <recent name="$PROJECT_DIR$/themes/ecedi/static/assets/fonts/DM-Serif-Text" />
       <recent name="$PROJECT_DIR$/themes/ecedi/assets/sass/ecedi/design-system" />
-      <recent name="$PROJECT_DIR$/static/assets/images" />
-      <recent name="$PROJECT_DIR$/assets" />
-      <recent name="$PROJECT_DIR$/themes" />
+    </key>
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="$PROJECT_DIR$/themes/ecedi/assets/sass/ecedi/utils" />
     </key>
   </component>
   <component name="SharedIndexes">

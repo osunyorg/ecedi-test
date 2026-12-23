@@ -4,7 +4,21 @@
 ////
 
 \:root
-  --radius-a: 0 0 #{pxToRem(30)} 0
-  --radius-b: 0 0 #{pxToRem(20)} 0
-  --radius-c: 0 0 #{pxToRem(60)} 0
-  --radius-d: 0 0 #{pxToRem(80)} 0
+  // Radius
+  --radius-a: 0 0 #{pxToRem(15)} 0
+  --radius-b: 0 0 #{pxToRem(10)} 0
+  --radius-c: 0 0 #{pxToRem(30)} 0
+  --radius-d: 0 0 #{pxToRem(40)} 0
+
+  // Header
+  --header-logo-size: calc(7.5 *  #{$header-logo-height})
+
+  @include media-breakpoint-up(desktop)
+    // Radius
+    --radius-a: 0 0 #{pxToRem(30)} 0
+    --radius-b: 0 0 #{pxToRem(20)} 0
+    --radius-c: 0 0 #{pxToRem(60)} 0
+    --radius-d: 0 0 #{pxToRem(80)} 0
+
+    // Header
+    --header-logo-size: calc(7.5 *  #{$header-logo-height-desktop})

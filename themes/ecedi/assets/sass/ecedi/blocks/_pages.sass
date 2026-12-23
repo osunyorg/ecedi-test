@@ -1,0 +1,22 @@
+////
+/// Osuny ecedi theme
+/// @file Block - Pages.
+////
+
+.block-pages
+  .parallax-wrapper &
+    padding-bottom: var(--block-space-y)
+    margin-bottom: 0
+    @include media-breakpoint-up(xxl)
+      margin-top: $spacing-7
+    .block-content
+      @include media-breakpoint-up(desktop)
+        padding-left: offset(5)
+      @include media-breakpoint-up(xxl)
+        padding-left: offset(6)
+    .pages--grid
+      @include media-breakpoint-up(desktop)
+        grid-template-columns: repeat(2, 1fr)
+      > li + li
+        @include media-breakpoint-down(desktop)
+          margin-top: $spacing-3

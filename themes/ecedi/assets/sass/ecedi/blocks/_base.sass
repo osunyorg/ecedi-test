@@ -4,3 +4,17 @@
 ////
 
 .block
+  .block-title
+    font-size: var(--h2-size) !important
+    color: $color-accent
+
+  &.block-class-button
+    a
+      @extend %button-default
+
+  &.block-class-alt-background
+    background-color: var(--color-background-alt)
+    margin-block: 0
+    padding-block: var(--block-space-y)
+    &:has(+ .block-call_to_action .call_to_action:not(.call_to_action--with-title).call_to_action--without-text)
+      padding-bottom: 0

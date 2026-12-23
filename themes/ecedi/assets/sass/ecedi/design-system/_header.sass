@@ -4,9 +4,7 @@
 ////
 
 header#document-header
-  --header-logo-size: calc(7.5 *  #{$header-logo-height})
   @include media-breakpoint-up(desktop)
-    --header-logo-size: calc(7.5 *  #{$header-logo-height-desktop})
     display: flex
     flex-direction: column
     align-items: flex-end
@@ -14,7 +12,7 @@ header#document-header
     padding-block: $header-nav-padding-y-desktop
     padding-left: calc(var(--header-logo-size) + #{pxToRem(30)})
     padding-right: var(--grid-gutter)
-  @include media-breakpoint-up(xxxl)
+  @include media-breakpoint-up(xxl)
     flex-direction: row
     justify-content: space-between
     align-items: center
