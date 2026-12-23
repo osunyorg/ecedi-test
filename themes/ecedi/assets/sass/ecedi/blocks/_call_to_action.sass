@@ -9,6 +9,8 @@
       @include h2
 
   .call_to_action
+    &.call_to_action--without-text
+      text-align: center
     .description
       p
         font-family: $body-font-family
@@ -78,3 +80,7 @@
           p
             font-size: var(--h2-size)
             font-weight: 500
+
+  // If follow a colored block
+  [class*=background] + &
+    margin-top: 0
