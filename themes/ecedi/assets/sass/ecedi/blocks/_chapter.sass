@@ -1,0 +1,39 @@
+////
+/// Osuny ecedi theme
+/// @file Block - Chapter.
+////
+
+.block-chapter
+  &.block-class-sticky
+    @include media-breakpoint-up(desktop)
+      position: sticky
+      top: 0
+
+    .block-content
+      @include media-breakpoint-up(desktop)
+        width: columns(4)
+      @include media-breakpoint-up(xxl)
+        width: columns(5)
+
+    .chapter
+      padding: $spacing-3 $spacing-4 $spacing-3 0
+      @include media-breakpoint-up(desktop)
+        padding: $spacing-4 $spacing-5
+      @include media-breakpoint-up(xxl)
+        padding: pxToRem(100) $spacing-6
+
+    &.block-chapter--no_background
+      .chapter
+        position: relative
+        background-color: var(--color-background)
+        border-radius: var(--radius-d)
+        // Inspired by osuny call-to-action block in page with sidebar
+        &::after
+          background-color: var(--color-background)
+          content: ''
+          display: block
+          position: absolute
+          top: 0
+          bottom: 0
+          right: 100%
+          width: grid-external-space()
