@@ -8,6 +8,7 @@
     --page-arrow-bg: inherit
 
     height: 100%
+    color: var(--color-custom-primary)
     background-color: var(--color-background)
     padding: $spacing-3 $spacing-3 $spacing-5
     border-radius: var(--radius-a)
@@ -23,13 +24,9 @@
       margin-bottom: $spacing-2
 
     a
-      &::after
-        position: absolute
-        right: pxToRem(30)
-        bottom: pxToRem(24)
-        background-color: var(--page-arrow-bg)
-        color: $color-custom-primary
-        padding: pxToRem(5) pxToRem(4) pxToRem(4) 0
+      @include bottom-right-arrow(#{pxToRem(30)} #{pxToRem(24)})
+        color: var(--color-custom-primary)
+        padding: pxToRem(4) pxToRem(4) pxToRem(4) 0
         @include media-breakpoint-up(desktop)
           right: pxToRem(40)
           bottom: pxToRem(32)

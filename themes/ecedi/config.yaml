@@ -10,3 +10,12 @@ params:
   components:
     lightbox:
       disabled: true
+
+  # SECTIONS
+  projects:
+    index:
+      layout: grid
+      options:
+        subtitle: false
+        summary: false
+        year: true

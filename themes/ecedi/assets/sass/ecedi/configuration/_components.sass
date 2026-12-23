@@ -32,7 +32,7 @@ $header-height-desktop: pxToRem(70)
 $header-border-bottom-width: 0
 
 // Menus
-$header-color: $color-custom-primary
+$header-color: var(--color-custom-primary)
 $header-nav-padding-y: pxToRem(2)
 $header-nav-padding-y-desktop: pxToRem(16)
 $header-upper-menu-padding-y: $header-nav-padding-y
@@ -44,7 +44,7 @@ $header-logo-height: pxToRem(20)
 $header-logo-height-desktop: pxToRem(20)
 
 //// FOOTER
-$footer-background-color: $color-custom-primary
+$footer-background-color: var(--color-custom-primary)
 $footer-color: #fff
 $footer-logo-height: pxToRem(60)
 $footer-logo-height-desktop: pxToRem(90)
@@ -53,3 +53,10 @@ $footer-logo-height-desktop: pxToRem(90)
 $hero-background-color: none
 $hero-height: auto
 $hero-height-desktop: auto
+
+//// CHIP
+$chip-background: var(--color-background)
+$chip-background-hover: var(--color-background)
+$chip-border: var(--border-width) solid $chip-background
+$chip-border-radius: 10rem
+$chip-color: var(--color-accent)
