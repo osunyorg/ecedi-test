@@ -4,24 +4,21 @@
 ////
 
 // Default buttons
-%custom-button
-  @include button-custom-transition
-  @include button-icon('arrow-right-line')
-
 .button, .btn, [class='button-']
-  @extend %custom-button
+  @include button-custom
 
 // Accent buttons
 %custom-button-accent
+  @include button-custom
   --btn-hover-background: var(--color-custom-primary)
 
 .button--accent,
 .button-accent
-  @extend %custom-button
   @extend %custom-button-accent
 
 // Alt buttons
 %custom-button-alt
+  @include button-custom
   --btn-color: var(--color-custom-primary)
   --btn-background: var(--color-alt)
   --btn-border: #{$btn-border-width} solid var(--btn-color)
@@ -35,6 +32,7 @@
 
 // Reversed buttons
 %custom-button-reversed
+  @include button-custom
   --btn-color: #{$btn-background}
   --btn-background: transparent
   --btn-border: #{$btn-border-width} solid var(--btn-color)
@@ -43,5 +41,4 @@
   --btn-hover-border: #{$btn-border-width} solid var(--btn-hover-color)
 
 .button--reversed
-  @extend %custom-button
   @extend %custom-button-reversed

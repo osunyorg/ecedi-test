@@ -3,14 +3,17 @@
 /// @file index Utils - Button
 ////
 
-@mixin button-custom-transition
-  transition: all $button-duration ease
+@mixin button-custom
+  @include button-icon('arrow-right-line')
+
+  transition: all $button-duration ease !important
   &::after
     transition: all $button-duration ease
   &:hover
     --btn-border-radius: 0
     &::after
       transform: translateX(#{pxToRem(5)})
+
 
 @mixin block-button-icon($icon)
   a,
