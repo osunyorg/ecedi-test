@@ -1,0 +1,80 @@
+////
+/// Osuny ecedi theme
+/// @file Block - Call-to-action.
+////
+
+.block-call_to_action
+  .block-title
+    @include in-page-with-or-without-sidebar
+      @include h2
+
+  .call_to_action
+    .description
+      p
+        font-family: $body-font-family
+
+  // Alt and No background variant
+  &--alt_background,
+  &--no_background
+    .call_to_action
+      .description
+        @include media-breakpoint-up(desktop)
+          margin-bottom: pxToRem(32)
+        p
+          @include body-text
+
+    .call_to_action--without-image:not(.call_to_action--without-text)
+      @include in-page-without-sidebar
+        & > div
+          .top
+            grid-column: 1/13
+            grid-row: 1
+            grid-template-columns: subgrid
+            .block-title
+              grid-column: 1/4
+            .description
+              grid-column: 6/11
+
+          .actions
+            grid-column: 6/12
+            flex-direction: row
+            flex-wrap: wrap
+            gap: pxToRem(40)
+            a
+              margin-top: 0!important
+
+  // Accent background variant
+  &--accent_background
+    body.full-width &
+      border-radius: var(--radius-d)
+      // Add superposition on footer
+      &:last-of-type
+        margin-bottom: pxToRem(-80) !important
+        position: relative
+        z-index: #{$zindex-footer + 1}
+    .block-title
+      color: inherit
+      body.full-width &
+        @include media-breakpoint-up(desktop)
+          margin-bottom: $spacing-5
+    .call_to_action
+      .description
+        p
+          font-weight: 700
+
+  // No background variant
+  &--no_background
+    margin-block: 0
+
+  // Alt background variant
+  &--alt_background
+    .call_to_action
+      body.page__home &
+        .description
+          margin-bottom: $spacing-3
+          @include media-breakpoint-up(desktop)
+            margin-bottom: $spacing-5
+
+          p
+            font-size: var(--h2-size)
+            font-weight: 500
