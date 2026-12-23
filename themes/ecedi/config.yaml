@@ -1,0 +1,12 @@
+theme: osuny
+_merge: deep
+params:
+  summary:
+    position: hero
+  search:
+    active: false
+
+  # COMPONENTS
+  components:
+    lightbox:
+      disabled: true
